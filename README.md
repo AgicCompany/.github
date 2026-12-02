@@ -88,7 +88,10 @@ Impediment   → ostacoli trasversali che bloccano il lavoro
 Alcuni attributi **non** sono nel form perché esistono come **Issue Field a livello di
 organizzazione** e si valorizzano dalla sidebar dell'issue (es. nei Bug):
 
-- **Priority**, **Severity**, **Detected in production**, **Bug categorization**, **Effort level**, **Effort (numeric)** (stima), ecc.
+- **Priority**, **Severity**, **Effort level**, **Start date**, **Target date**, **Detected in production**, **Bug categorization**, **Effort (numeric)** (stima), **Blocked**, ecc.
+
+> Priority, Severity, Effort level, Start date e Target date hanno **un solo valore**, sull'issue: i
+> Project li mostrano come colonne (Issue Field aggiunti al progetto), non come campi propri.
 
 > La **stima** usa l'Issue Field org-level **Effort (numeric)** (pinnato al tipo User story),
 > mentre **Iteration** e un **campo del Project** (Scrum), valorizzato sulla board del progetto.

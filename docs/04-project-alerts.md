@@ -142,9 +142,9 @@ Soglie, stati, valori e mappatura tipi sono nel blocco `CONFIG` in cima a
 - soglie temporali (`dueSoonDays`, `staleDays`, `impedimentMaxAgeDays`, `highPriorityBacklogDays`, ...);
 - stati: derivati dallo status nativo per **categoria** e dall'Issue Field `Blocked`, in `scripts/lib/status.mjs`
   (condiviso con digest, metriche e conformita');
-- `Priority`, `Severity` e `Target date`: vale il campo di progetto, se esiste ed è valorizzato; altrimenti
-  l'Issue Field org-level con lo stesso nome (sidebar dell'issue). Regola in `scripts/lib/fields.mjs`, condivisa
-  con digest e metriche. Quando il campo di progetto viene eliminato resta solo l'Issue Field;
+- `Priority`, `Severity` e `Target date`: letti dall'Issue Field org-level con lo stesso nome (sidebar
+  dell'issue). Solo sui progetti che hanno ancora un campo di progetto con quel nome (non migrati) vale il campo
+  di progetto, se valorizzato. Regola in `scripts/lib/fields.mjs`, condivisa con digest e metriche;
 - valori `highPriorityValues` (Priority) e `criticalSeverityValues` (Severity);
 - mappatura tipi `bugTypes`, `impedimentTypes`, `parentTypes` (letti da Issue Type nativo, in fallback dalle label).
 
@@ -153,8 +153,8 @@ Adattare questi valori a quelli effettivamente configurati sui progetti.
 ## Manutenzione e limiti noti
 
 - **Rotazione token**: se il PAT scade/cambia, aggiornare il secret `PROJECTS_TOKEN`.
-- **Valori dei campi**: sul template `Priority`/`Severity`/`Effort` possono risultare vuoti via
-  API finche non configurati sul progetto reale; allineare `CONFIG` ai valori usati.
+- **Valori dei campi**: Priority, Severity e Target date sono Issue Field di organizzazione; i valori usati
+  in `CONFIG` (`highPriorityValues`, `criticalSeverityValues`) devono corrispondere alle loro opzioni.
 - **Limiti API GitHub**:
   - le viste (creazione, filtri, campi visibili) sono gestibili **solo da UI**;
   - il `GITHUB_TOKEN` di default **non** scrive i Project di organizzazione;

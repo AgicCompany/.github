@@ -69,8 +69,12 @@ Istruzioni operative complete: vedi il [README della cartella semplificata](../.
 ## Campi org-level vs campi nel form
 
 Alcuni attributi NON stanno nei form perche esistono come **Issue Field org-level** (sidebar issue):
-Priority, Severity, Effort level, **Effort (numeric)**, Detected in production, Bug categorization, ecc.
-Questo evita duplicazioni e li rende utilizzabili nei filtri/raggruppamenti dei Project.
+Priority, Severity, Effort level, Start date, Target date, **Effort (numeric)**, Detected in production,
+Bug categorization, ecc. Questo evita duplicazioni e li rende utilizzabili nei filtri/raggruppamenti dei Project.
+
+> **Un solo valore per issue.** Dal 01/12/2026 Priority, Severity, Effort level, Start date e Target date
+> sono **solo** Issue Field: i template e i progetti li mostrano come colonne, ma il valore sta sull'issue.
+> Modificarlo dalla sidebar dell'issue o dalla colonna del progetto e la stessa cosa.
 
 > La **stima** si valorizza tramite l'Issue Field org-level **Effort (numeric)** (pinnato al tipo
 > User story), mentre **Iteration** e un **campo del Project** (Scrum): si valorizza quando l'issue
@@ -79,8 +83,8 @@ Questo evita duplicazioni e li rende utilizzabili nei filtri/raggruppamenti dei 
 | Dove valorizzare | Campi |
 |------------------|-------|
 | **Nel form** (corpo issue) | Repro steps, Acceptance criteria, descrizioni, checklist |
-| **Nella sidebar** (Issue Field org-level) | Priority, Severity, Effort level, **Effort (numeric)** (stima), Detected in production, Bug categorization, ... |
-| **Nel Project** (campo di board) | Status, Iteration (Scrum), Target date, ... |
+| **Nella sidebar** (Issue Field org-level, visibili anche come colonne nel Project) | Priority, Severity, Effort level, Start date, Target date, **Effort (numeric)** (stima), Blocked, Detected in production, Bug categorization, ... |
+| **Nel Project** (campo di board) | Status (specchio dello status nativo), Iteration (Scrum), 🚨 Alert (scritto dalle automazioni) |
 
 ## Come modificare i template
 
