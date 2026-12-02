@@ -164,7 +164,7 @@ segue il flusso: info progetto → 📈 metrica → ⚙️ impostazioni, per res
 |------|-------|
 | `scripts/lib/projects.mjs` | Helper condivisi (GraphQL, item, iteration, throughput, README) |
 | `scripts/lib/status.mjs` | Stati degli item da status nativo, vecchi nomi e Issue Field `Blocked` (+ test `status.test.mjs`) |
-| `scripts/lib/fields.mjs` | Lettura di Priority, Severity e Target date da campo di progetto o Issue Field (+ test `fields.test.mjs`) |
+| `scripts/lib/fields.mjs` | Lettura di Priority, Severity e Target date dall'Issue Field (campo di progetto solo sui progetti non migrati) (+ test `fields.test.mjs`) |
 | `scripts/migrate-native-status.mjs` | Migrazione di un progetto allo status nativo (dry-run per default) |
 | `scripts/project-digest.mjs` | Digest → status update (Scrum/Kanban) |
 | `scripts/project-metrics.mjs` | Velocity (Scrum) / Throughput (Kanban) → README + CSV |
