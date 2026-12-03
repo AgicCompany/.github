@@ -13,10 +13,10 @@ Modelli abilitati per l'enterprise AGIC, con costo e quando usarli.
 | **MAI Code 2 Flash** | **$0,05 / $0,25**<br>🏷️ promo fino al 17/05/2027 | Coding rapido, task chiari e ripetitivi<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **Add-on economico** |
 | **MAI Code 2** | **$0,50 / $2,50**<br>🏷️ promo fino al 17/05/2027 | coding quotidiano e task multi-file quando si preferisce un modello MAI<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **add-on MAI capace** |
 | **Gemini 4 Hydrogen** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile** |
-| **Gemini 4 Carbon** | **$2 / $10**<br>🏷️ promo fino al 01/12/2026 | Reasoning complesso e task multi-step in cui un modello Google è più adatto del default<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente** |
 | **Grok 4.7** | **$2 / $6**<br>$4 / $12 >200K | Workflow agentici e problem solving multi-step | **Add-on / alternativa di provider** |
 | **Gemini 4 Neon** | **$3 / $15** | Lavoro di produzione veloce e ad alte capacità, refactor multi-file, analisi di documenti complessi e workflow agentici quando si preferisce un'opzione Google | **Add-on Google premium e versatile** |
 | **Kimi K3** | **$3 / $15** | Codebase molto grandi, contesto esteso e workflow agentici lunghi | **Add-on long context**<br>⏳ in dismissione: disattivato dal 14/12/2026, non usarlo per nuovi lavori → usa Auto |
+| **Gemini 4 Carbon** | **$4 / $20** | Reasoning complesso e task multi-step in cui un modello Google è più adatto del default<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente** |
 
 ## Modelli riservati a team specifici
 
@@ -25,8 +25,8 @@ Modelli abilitati solo per specifici team (tramite team enterprise `ent:<slug>`)
 | Modello | Team autorizzati | Costo input / output\* | Quando usarlo | Ruolo |
 | --- | --- | --- | --- | --- |
 | **Claude Fable 5.2** | `copilot-frontier` | **$8 / $40** | Valutazione delle capacità frontier sui task più difficili di reasoning, architettura e agentici prima di qualsiasi rollout più ampio; non per il lavoro di routine | **Escalation frontier (solo governance)** |
-| **Gemini 4 Argon** | `copilot-auditors` | **$2 / $10**<br>🏷️ promo fino al 01/12/2026 | Audit e confronto del comportamento dei modelli Google su reasoning complesso e task multi-step; usa Gemini 4 Carbon per il lavoro di routine<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente (solo per auditor)** |
+| **Gemini 4 Argon** | `copilot-auditors` | **$4 / $20** | Audit e confronto del comportamento dei modelli Google su reasoning complesso e task multi-step; usa Gemini 4 Carbon per il lavoro di routine<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente (solo per auditor)** |
 
-_Aggiornato il 25/11/2026. Fonte: [config/copilot-models.yaml](https://github.com/AgicCompany/org-github-management/blob/main/config/copilot-models.yaml)._
+_Aggiornato il 03/12/2026. Fonte: [config/copilot-models.yaml](https://github.com/AgicCompany/org-github-management/blob/main/config/copilot-models.yaml)._
 
 \* Costi in AI credits per 1M token (input / output), 1 credit = $0,01. Dove indicato, il prezzo cambia oltre una soglia di contesto (es. >272K token).
