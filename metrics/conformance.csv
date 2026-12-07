@@ -1,41 +1,46 @@
 snapshot_date,project_number,project_title,method,conformant,status_kind,missing_fields,missing_status_options,extra_status_options,missing_views,project_planning_fields
-2026-11-30,1,@KeyserDSoze's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
-2026-11-30,4,@lorenzotestiagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
-2026-11-30,5,@marziamariottoagic_testScrum,kanban,no,incompleto,Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,Priority
-2026-11-30,15,@giuseppemontanaroagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
-2026-11-30,17,@danieleincalzaagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
-2026-11-30,19,ferroli/hydra,kanban,no,nativo,Target date,,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,Priority|Severity|Effort level
-2026-11-30,20,ucan/servizi_al_cittadino,scrum,no,nativo,Target date,,,Backlog|Sprint backlog|Sprint board|Sprint breakdown|Roadmap|Bug tracking|Impediment tracking|Alert attivi,Priority|Severity|Effort level
-2026-11-30,42,IP.agic_bob,kanban,no,nativo,Priority|Severity|Effort level|🚨 Alert|Target date,,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
-2026-11-30,10,GitHub Adoption,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,13,Isokinetic Implementation,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,18,isok-bcproject,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,21,ce-demo/esa_germany,scrum,yes,da migrare,,Backlog|Todo|In review|Not planned|Duplicate,New|In analysis|Ready to work|Approved|To Do|Ready for qa|Validated by QA|Removed,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,23,alperia-lava,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,24,ferroli-hydra,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,25,isoki-bc_customization,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,26,ucan-servizi_al_cittadino,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,28,ce-demo/acquedotto_lucano,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,29,Agic-chiomenti-github,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,30,chiome-legal_pricing_assistant,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,31,dedagroup-agent_data_platform,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,32,bricofer-startrade,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,33,enpav-sirena,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,34,ce-demo/universita_bicocca,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,36,stevanato-myspace3_0,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,38,Internal.bc_workflow,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,39,iccrom-website,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,40,Internal.fabric-agentic-template,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,41,safety21-contact_center,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,43,bolton-bc_customization,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,44,Internal.fabric-agentic-cicd-plugin,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,45,novomatic-bc_customization,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,46,chiome-legal_pricing_assistant-fabric,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,47,IP.presale_agent,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,48,oberalp-bc_customization,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,49,Internal.delivery_manager,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,50,Internal.edge_lens,kanban,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,52,IP.timevision,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,55,faac-demo_field_service,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,56,ce-demo/gruppo_ristorfoods,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
-2026-11-30,57,faac-demo_contact_center,scrum,yes,nativo,,,,,Priority|Severity|Effort level|Start date|Target date
+2026-12-07,1,@KeyserDSoze's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,4,@lorenzotestiagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,5,@marziamariottoagic_testScrum,kanban,no,incompleto,Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,Priority
+2026-12-07,15,@giuseppemontanaroagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,17,@danieleincalzaagic's untitled project,kanban,no,incompleto,Priority|Severity|Effort level|🚨 Alert|Target date,Backlog|In review|Not planned|Duplicate,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,19,ferroli/hydra,kanban,no,nativo,Target date,,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,20,ucan/servizi_al_cittadino,scrum,no,nativo,Target date,,,Backlog|Sprint backlog|Sprint board|Sprint breakdown|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,42,IP.agic_bob,kanban,no,nativo,Priority|Severity|Effort level|🚨 Alert|Target date,,,Backlog|Board|Roadmap|Bug tracking|Impediment tracking|Alert attivi,
+2026-12-07,10,GitHub Adoption,kanban,yes,nativo,,,,,
+2026-12-07,13,Isokinetic Implementation,kanban,yes,nativo,,,,,
+2026-12-07,18,isok-bcproject,kanban,yes,nativo,,,,,
+2026-12-07,21,ce-demo/esa_germany,scrum,yes,da migrare,,Backlog|Todo|In review|Not planned|Duplicate,New|In analysis|Ready to work|Approved|To Do|Ready for qa|Validated by QA|Removed,,
+2026-12-07,23,alperia-lava,kanban,yes,nativo,,,,,
+2026-12-07,24,ferroli-hydra,kanban,yes,nativo,,,,,
+2026-12-07,25,isoki-bc_customization,kanban,yes,nativo,,,,,
+2026-12-07,26,ucan-servizi_al_cittadino,scrum,yes,nativo,,,,,
+2026-12-07,28,ce-demo/acquedotto_lucano,scrum,yes,nativo,,,,,
+2026-12-07,29,Agic-chiomenti-github,kanban,yes,nativo,,,,,
+2026-12-07,30,chiome-legal_pricing_assistant,kanban,yes,nativo,,,,,
+2026-12-07,31,dedagroup-agent_data_platform,kanban,yes,nativo,,,,,
+2026-12-07,32,bricofer-startrade,kanban,yes,nativo,,,,,
+2026-12-07,33,enpav-sirena,kanban,yes,nativo,,,,,
+2026-12-07,34,ce-demo/universita_bicocca,scrum,yes,nativo,,,,,
+2026-12-07,36,stevanato-myspace3_0,kanban,yes,nativo,,,,,
+2026-12-07,38,Internal.bc_workflow,kanban,yes,nativo,,,,,
+2026-12-07,39,iccrom-website,kanban,yes,nativo,,,,,
+2026-12-07,40,Internal.fabric-agentic-template,kanban,yes,nativo,,,,,
+2026-12-07,41,safety21-contact_center,kanban,yes,nativo,,,,,
+2026-12-07,43,bolton-bc_customization,kanban,yes,nativo,,,,,
+2026-12-07,44,Internal.fabric-agentic-cicd-plugin,kanban,yes,nativo,,,,,
+2026-12-07,45,novomatic-bc_customization,kanban,yes,nativo,,,,,
+2026-12-07,46,chiome-legal_pricing_assistant-fabric,kanban,yes,nativo,,,,,
+2026-12-07,47,IP.presale_agent,scrum,yes,nativo,,,,,
+2026-12-07,48,oberalp-bc_customization,kanban,yes,nativo,,,,,
+2026-12-07,49,Internal.delivery_manager,kanban,yes,nativo,,,,,
+2026-12-07,50,Internal.edge_lens,kanban,yes,nativo,,,,,
+2026-12-07,52,IP.timevision,scrum,yes,nativo,,,,,
+2026-12-07,55,faac-demo_field_service,scrum,yes,nativo,,,,,
+2026-12-07,56,ce-demo/gruppo_ristorfoods,scrum,yes,nativo,,,,,
+2026-12-07,57,faac-demo_contact_center,scrum,yes,nativo,,,,,
+2026-12-07,59,ce-demo/almo_nature,scrum,yes,da migrare,,,Ready for QA,,
+2026-12-07,60,complife-bc_customization,kanban,yes,nativo,,,,,
+2026-12-07,63,ce-demo_almo_nature,scrum,yes,nativo,,,,,
+2026-12-07,64,ce-demo/natuzzi,scrum,yes,nativo,,,,,
+2026-12-07,65,ce-demo_natuzzi,scrum,yes,nativo,,,,,
