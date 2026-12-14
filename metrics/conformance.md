@@ -1,6 +1,6 @@
 # Report di conformita' progetti (org-wide)
 
-_Read-only · agg. 2026-12-07 · 45 progetti analizzati · 8 non conformi · 2 con warning_
+_Read-only · agg. 2026-12-14 · 45 progetti analizzati · 8 non conformi · 2 con warning_
 
 Standard di riferimento: template **#8 agic_scrum** / **#9 agic_kanban**.
 La conformita' "hard" richiede tutti i campi obbligatori e uno Status **nativo** o **da migrare**.
@@ -57,9 +57,9 @@ Verdetto: ✅ conforme · ⚠️ conforme con warning · ❌ non conforme.
 | 57 | faac-demo_contact_center | scrum | ✅ | nativo | — | — | — |
 | 59 | ce-demo/almo_nature | scrum | ⚠️ | da migrare | — | — | — |
 | 60 | complife-bc_customization | kanban | ✅ | nativo | — | — | — |
-| 63 | ce-demo_almo_nature | scrum | ✅ | nativo | — | — | — |
 | 64 | ce-demo/natuzzi | scrum | ✅ | nativo | — | — | — |
-| 65 | ce-demo_natuzzi | scrum | ✅ | nativo | — | — | — |
+| 66 | ce-demo_almo_nature | scrum | ✅ | nativo | — | — | — |
+| 67 | ce-demo_natuzzi | scrum | ✅ | nativo | — | — | — |
 
 ## ❌ Non conformi — azione consigliata
 - **#1 @KeyserDSoze's untitled project** — campi mancanti: Priority, Severity, Effort level, 🚨 Alert, Target date; opzioni Status native mancanti: Backlog, In review, Not planned, Duplicate. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
