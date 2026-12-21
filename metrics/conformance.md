@@ -1,6 +1,6 @@
 # Report di conformita' progetti (org-wide)
 
-_Read-only · agg. 2026-12-14 · 45 progetti analizzati · 8 non conformi · 2 con warning_
+_Read-only · agg. 2026-12-21 · 48 progetti analizzati · 10 non conformi · 2 con warning_
 
 Standard di riferimento: template **#8 agic_scrum** / **#9 agic_kanban**.
 La conformita' "hard" richiede tutti i campi obbligatori e uno Status **nativo** o **da migrare**.
@@ -23,6 +23,8 @@ Verdetto: ✅ conforme · ⚠️ conforme con warning · ❌ non conforme.
 | 19 | ferroli/hydra | kanban | ❌ | nativo | Target date | — | Backlog, Board, Roadmap, Bug tracking, Impediment tracking, Alert attivi |
 | 20 | ucan/servizi_al_cittadino | scrum | ❌ | nativo | Target date | — | Backlog, Sprint backlog, Sprint board, Sprint breakdown, Roadmap, Bug tracking, Impediment tracking, Alert attivi |
 | 42 | IP.agic_bob | kanban | ❌ | nativo | Priority, Severity, Effort level, 🚨 Alert, Target date | — | Backlog, Board, Roadmap, Bug tracking, Impediment tracking, Alert attivi |
+| 68 | @marcorussoagic's untitled project | kanban | ❌ | incompleto | Priority, Severity, Effort level, 🚨 Alert, Target date | Backlog, In review, Not planned, Duplicate | Backlog, Board, Roadmap, Bug tracking, Impediment tracking, Alert attivi |
+| 69 | @marcorussoagic's untitled project | kanban | ❌ | incompleto | Priority, Severity, Effort level, 🚨 Alert, Target date | Backlog, In review, Not planned, Duplicate | Backlog, Board, Roadmap, Bug tracking, Impediment tracking, Alert attivi |
 | 10 | GitHub Adoption | kanban | ✅ | nativo | — | — | — |
 | 13 | Isokinetic Implementation | kanban | ✅ | nativo | — | — | — |
 | 18 | isok-bcproject | kanban | ✅ | nativo | — | — | — |
@@ -60,6 +62,7 @@ Verdetto: ✅ conforme · ⚠️ conforme con warning · ❌ non conforme.
 | 64 | ce-demo/natuzzi | scrum | ✅ | nativo | — | — | — |
 | 66 | ce-demo_almo_nature | scrum | ✅ | nativo | — | — | — |
 | 67 | ce-demo_natuzzi | scrum | ✅ | nativo | — | — | — |
+| 70 | cefla-devsecops_poc | kanban | ✅ | nativo | — | — | — |
 
 ## ❌ Non conformi — azione consigliata
 - **#1 @KeyserDSoze's untitled project** — campi mancanti: Priority, Severity, Effort level, 🚨 Alert, Target date; opzioni Status native mancanti: Backlog, In review, Not planned, Duplicate. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
@@ -70,6 +73,8 @@ Verdetto: ✅ conforme · ⚠️ conforme con warning · ❌ non conforme.
 - **#19 ferroli/hydra** — campi mancanti: Target date. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
 - **#20 ucan/servizi_al_cittadino** — campi mancanti: Target date. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
 - **#42 IP.agic_bob** — campi mancanti: Priority, Severity, Effort level, 🚨 Alert, Target date. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
+- **#68 @marcorussoagic's untitled project** — campi mancanti: Priority, Severity, Effort level, 🚨 Alert, Target date; opzioni Status native mancanti: Backlog, In review, Not planned, Duplicate. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
+- **#69 @marcorussoagic's untitled project** — campi mancanti: Priority, Severity, Effort level, 🚨 Alert, Target date; opzioni Status native mancanti: Backlog, In review, Not planned, Duplicate. Ricrearlo da template o migrare lo Status (scripts/migrate-native-status.mjs).
 
 ## ⚠️ Conformi con warning
 - **#21 ce-demo/esa_germany** — Status da migrare allo status nativo (opzioni: New, In analysis, Ready to work, Approved, To Do, Ready for qa, Validated by QA, Removed).
