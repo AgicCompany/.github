@@ -7,15 +7,17 @@ Modelli abilitati per l'enterprise AGIC, con costo e quando usarli.
 | --- | --- | --- | --- |
 | **GPT-6 Luna** | **$0,10 / $0,50**<br>$0,20 / $0,75 >272K | Coding quotidiano, modifiche circoscritte, test, documentazione, SQL, piccoli bug e task ripetitivi | **Default economico e veloce** |
 | **Claude Haiku 5.5** | **$0,10 / $0,50**<br>$0,50 / $2,50 >100K | Coding quotidiano, modifiche circoscritte e piccoli task ripetitivi quando si preferisce un'alternativa Anthropic veloce | **Default economico e veloce** |
-| **Claude Sonnet 5.5** | **$2 / $10** | Feature, debugging, refactor, task multi-file e Agent Mode | **Default per il lavoro più strutturato** |
+| **Claude Sonnet 5.5** | **$2 / $10** | Feature, debugging, refactor, task multi-file e Agent Mode | **Default per il lavoro più strutturato**<br>⏳ in dismissione: disattivato dal 22/01/2027, non usarlo per nuovi lavori → usa Claude Sonnet 5.6 |
+| **Claude Sonnet 5.6** | **$2 / $10** | Feature, debugging, refactor, task multi-file e Agent Mode | **Default per il lavoro più strutturato** |
 | **GPT-6.2 Sol** | **$2 / $10**<br>$4 / $15 >272K | Problemi complessi, debugging difficile, architettura, migrazioni e reasoning elevato | **Escalation per task complessi** |
-| **Claude Opus 5.5** | **$4 / $20** | Task particolarmente difficili, agent di lunga durata, problemi ambigui o già falliti con altri modelli | **Escalation avanzata** |
+| **Claude Opus 5.5** | **$4 / $20** | Task particolarmente difficili, agent di lunga durata, problemi ambigui o già falliti con altri modelli | **Escalation avanzata**<br>⏳ in dismissione: disattivato dal 22/01/2027, non usarlo per nuovi lavori → usa Claude Opus 5.6 |
+| **Claude Opus 5.6** | **$4 / $20** | Task particolarmente difficili, agent di lunga durata, problemi ambigui o già falliti con altri modelli | **Escalation avanzata** |
 | **MAI Code 2 Flash** | **$0,05 / $0,25**<br>🏷️ promo fino al 17/05/2027 | Coding rapido, task chiari e ripetitivi<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **Add-on economico** |
 | **MAI Code 2** | **$0,50 / $2,50**<br>🏷️ promo fino al 17/05/2027 | coding quotidiano e task multi-file quando si preferisce un modello MAI<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **add-on MAI capace** |
-| **Gemini 4 Hydrogen** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile** |
+| **Gemini 4 Hydrogen** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile**<br>⏳ in dismissione: disattivato dal 22/01/2027, non usarlo per nuovi lavori → usa Gemini Helium |
+| **Gemini Helium** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile** |
 | **Grok 4.7** | **$2 / $6**<br>$4 / $12 >200K | Workflow agentici e problem solving multi-step | **Add-on / alternativa di provider** |
 | **Gemini 4 Neon** | **$3 / $15** | Lavoro di produzione veloce e ad alte capacità, refactor multi-file, analisi di documenti complessi e workflow agentici quando si preferisce un'opzione Google | **Add-on Google premium e versatile** |
-| **Kimi K3** | **$3 / $15** | Codebase molto grandi, contesto esteso e workflow agentici lunghi | **Add-on long context**<br>⏳ in dismissione: scadenza superata il 14/12/2026, non usarlo per nuovi lavori → usa Auto |
 | **Gemini 4 Carbon** | **$4 / $20** | Reasoning complesso e task multi-step in cui un modello Google è più adatto del default<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente** |
 
 ## Modelli riservati a team specifici
@@ -26,6 +28,6 @@ Modelli abilitati solo per specifici team (tramite team enterprise `ent:<slug>`)
 | --- | --- | --- | --- | --- |
 | **Claude Fable 5.2** | `copilot-frontier` | **$8 / $40** | Valutazione delle capacità frontier sui task più difficili di reasoning, architettura e agentici prima di qualsiasi rollout più ampio; non per il lavoro di routine | **Escalation frontier (solo governance)** |
 
-_Aggiornato il 18/12/2026. Fonte: [config/copilot-models.yaml](https://github.com/AgicCompany/org-github-management/blob/main/config/copilot-models.yaml)._
+_Aggiornato il 22/12/2026. Fonte: [config/copilot-models.yaml](https://github.com/AgicCompany/org-github-management/blob/main/config/copilot-models.yaml)._
 
 \* Costi in AI credits per 1M token (input / output), 1 credit = $0,01. Dove indicato, il prezzo cambia oltre una soglia di contesto (es. >272K token).
