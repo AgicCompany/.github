@@ -12,13 +12,14 @@ Modelli abilitati per l'enterprise AGIC, con costo e quando usarli.
 | **GPT-6.2 Sol** | **$2 / $10**<br>$4 / $15 >272K | Problemi complessi, debugging difficile, architettura, migrazioni e reasoning elevato | **Escalation per task complessi** |
 | **Claude Opus 5.5** | **$4 / $20** | Task particolarmente difficili, agent di lunga durata, problemi ambigui o già falliti con altri modelli | **Escalation avanzata**<br>⏳ in dismissione: disattivato dal 22/01/2027, non usarlo per nuovi lavori → usa Claude Opus 5.6 |
 | **Claude Opus 5.6** | **$4 / $20** | Task particolarmente difficili, agent di lunga durata, problemi ambigui o già falliti con altri modelli | **Escalation avanzata** |
+| **Gemini 4 Carbon** | **$4 / $20** | Reasoning complesso e task multi-step in cui un modello Google è più adatto del default<br>⚠️ Prezzo promozionale terminato il 2026-12-01; usa Gemini Helium per il lavoro Google di routine | **Escalation Google potente** |
 | **MAI Code 2 Flash** | **$0,05 / $0,25**<br>🏷️ promo fino al 17/05/2027 | Coding rapido, task chiari e ripetitivi<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **Add-on economico** |
 | **MAI Code 2** | **$0,50 / $2,50**<br>🏷️ promo fino al 17/05/2027 | coding quotidiano e task multi-file quando si preferisce un modello MAI<br>⚠️ Prezzo promozionale fino al 2027-05-17; rivalutare alla scadenza | **add-on MAI capace** |
 | **Gemini 4 Hydrogen** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile**<br>⏳ in dismissione: disattivato dal 22/01/2027, non usarlo per nuovi lavori → usa Gemini Helium |
 | **Gemini Helium** | **$1,50 / $7,50** | Feature quotidiane, prototipazione e task multi-file quando si preferisce un'opzione Google più leggera di Gemini 4 Carbon | **Add-on Google versatile** |
+| **Kimi K3.1 Pro** | **$2 / $10** | Workflow agentici e coding in più passaggi quando si preferisce un modello Moonshot AI (open-weight) | **Add-on Moonshot AI** |
 | **Grok 4.7** | **$2 / $6**<br>$4 / $12 >200K | Workflow agentici e problem solving multi-step | **Add-on / alternativa di provider** |
 | **Gemini 4 Neon** | **$3 / $15** | Lavoro di produzione veloce e ad alte capacità, refactor multi-file, analisi di documenti complessi e workflow agentici quando si preferisce un'opzione Google | **Add-on Google premium e versatile** |
-| **Gemini 4 Carbon** | **$4 / $20** | Reasoning complesso e task multi-step in cui un modello Google è più adatto del default<br>⚠️ Il prezzo promozionale termina il 2026-12-01 e il prezzo post-promo non è pubblicato; rivalutare quando lo sarà | **Add-on Google potente** |
 
 ## Modelli riservati a team specifici
 
@@ -27,6 +28,7 @@ Modelli abilitati solo per specifici team (tramite team enterprise `ent:<slug>`)
 | Modello | Team autorizzati | Costo input / output\* | Quando usarlo | Ruolo |
 | --- | --- | --- | --- | --- |
 | **Claude Fable 5.2** | `copilot-frontier` | **$8 / $40** | Valutazione delle capacità frontier sui task più difficili di reasoning, architettura e agentici prima di qualsiasi rollout più ampio; non per il lavoro di routine | **Escalation frontier (solo governance)** |
+| **GPT-6.3 Astra** | `copilot-frontier` | **$8 / $40**<br>$16 / $60 >272K | Valutazione delle capacità di frontiera di OpenAI sui task più difficili di reasoning, architettura e agentici prima di un rollout più ampio; non per il lavoro di routine | **Escalation OpenAI di frontiera (solo governance)** |
 
 _Aggiornato il 22/12/2026. Fonte: [config/copilot-models.yaml](https://github.com/AgicCompany/org-github-management/blob/main/config/copilot-models.yaml)._
 
